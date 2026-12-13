@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BSIT 1A</title>
+<meta name="theme-color" content="#0b6e5f">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>BSIT 1A</h1>
+  <p class="muted" id="today"></p>
+  <p class="muted" id="status" role="status">Loading…</p>
+  <button id="install" hidden>Install app</button>
+  <h2>Announcements</h2>
+  <form id="post" hidden><input id="msg" class="wide" placeholder="New announcement" maxlength="500" required><button>Post</button></form>
+  <ul id="news"></ul>
+  <h2>Class schedule</h2>
+  <div class="tabs" id="days"></div>
+  <ul id="classes"></ul>
+  <h2>Deadlines</h2>
+  <form id="add" hidden><input id="text" class="wide" placeholder="New task" maxlength="200" required><input id="due" type="date" required><button>Add task</button></form>
+  <ul id="tasks"></ul>
+  <p class="muted">Your checkmarks are saved only on your device.</p>
+  <button id="signin" hidden>Owner sign in</button>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
