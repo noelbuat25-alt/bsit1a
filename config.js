@@ -6,7 +6,7 @@ export const firebaseConfig = {
   appId: "1:751793934322:web:14ed61e3baeed89a16e56b"
 };
 // 2) Your Google account email (also put it in firestore.rules)
-export const OWNER_EMAIL = "noebuat25@gmail.com";
+export const OWNER_EMAIL = "noelbuat25@gmail.com";
 // 3) Class schedule (sample, replace with the real one)
 export const SCHEDULE = {
   Mon: ["8:00 AM · Programming 1 · Lab 2", "1:00 PM · Mathematics · Room 204"],
